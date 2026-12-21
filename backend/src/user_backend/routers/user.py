@@ -1,4 +1,4 @@
-from typin import List
+from typing import List
 
 from fastapi import APIRouter, HTTPException, status
 from sqlalchemy import select
