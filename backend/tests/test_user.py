@@ -1,5 +1,8 @@
 from fastapi.testclient import TestClient
-from backend.main import app
+
+
+from user_backend.__main__ import app
+
 
 client = TestClient(app)
 
